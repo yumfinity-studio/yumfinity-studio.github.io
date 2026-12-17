@@ -1,0 +1,2 @@
+# app-ads.txt for Foodie Passport (Yumfinity)
+# Replace this file with the lines LevelPlay gives you: LevelPlay dashboard -> Settings -> app-ads.txt.
