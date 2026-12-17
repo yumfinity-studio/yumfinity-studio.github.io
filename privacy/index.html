@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foodie Passport Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff7ea,#1a1326);--ink:light-dark(#2a1d3d,#f3ecff);--soft:light-dark(#5e4f74,#c9bde0);--card:light-dark(#ffffff,#251b36);--line:light-dark(#ecdcc2,#3a2c52);--purple:#4b2a8a;--gold:#f3b23a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:light-dark(#4b2a8a,#c8b2ff)}
+html{scroll-padding-top:72px}
+.cover{background:var(--purple);color:#fff;padding:clamp(28px,5vw,64px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.cover h1{font-size:clamp(34px,6vw,52px);color:#fff}
+.cover p{color:#e6dcff;max-width:34em;margin:.8em 0 0}
+.cover .date{color:var(--gold);font-weight:700;margin-top:1em}
+.cover svg{width:100%;max-width:340px;justify-self:center;height:auto}
+@media(max-width:600px){.cover{grid-template-columns:1fr}.cover svg{max-width:220px}}
+.links{display:flex;gap:6px 18px;flex-wrap:wrap;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.links a{font-weight:700;font-size:15px;text-decoration:none;padding:6px 0}
+@media(min-width:900px){.links{position:sticky;top:0;z-index:2}}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+section{padding:8px 0 22px;border-bottom:1px solid var(--line)}
+section:last-child{border-bottom:0}
+h2{font-size:clamp(24px,3.2vw,32px);margin:18px 0 8px;display:flex;gap:12px;align-items:center}
+h2::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:3px solid var(--gold)}
+.note{color:var(--soft);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:light-dark(#f6ecff,#2e2242)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+.foot{background:var(--purple);color:#e6dcff;padding:24px max(5vw,16px);text-align:center}
+.foot a{color:#fff;font-weight:700}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div>
+    <h1>Foodie Passport privacy policy</h1>
+    <p>What the game keeps, what our partners see, and how you stay in control. The game needs no account and asks for no name, email or contacts.</p>
+    <p class="date">Effective 4 December 2026</p>
+  </div>
+  <svg viewBox="0 0 300 220" role="img" aria-label="A passport with a gold stamp">
+    <rect x="40" y="18" width="200" height="190" rx="18" fill="#2f1760"/>
+    <rect x="30" y="10" width="200" height="190" rx="18" fill="#6a3fc0"/>
+    <rect x="30" y="10" width="200" height="190" rx="18" fill="none" stroke="#f3b23a" stroke-width="3" stroke-dasharray="4 7"/>
+    <circle cx="130" cy="88" r="40" fill="none" stroke="#f3b23a" stroke-width="5"/>
+    <path d="M90 88h80M130 48c-18 22-18 58 0 80M130 48c18 22 18 58 0 80" fill="none" stroke="#f3b23a" stroke-width="4"/>
+    <rect x="72" y="146" width="116" height="10" rx="5" fill="#f3b23a"/>
+    <g transform="rotate(-14 228 150)">
+      <circle cx="228" cy="150" r="46" fill="#fff7ea" stroke="#e0483e" stroke-width="5"/>
+      <circle cx="228" cy="150" r="36" fill="none" stroke="#e0483e" stroke-width="2" stroke-dasharray="3 4"/>
+      <path d="M206 154l40-12-6 10 14 4-14 4 6 10z" fill="#e0483e"/>
+    </g>
+  </svg>
+</header>
+<nav class="links" aria-label="Sections">
+  <a href="#data">Data</a><a href="#ads">Ads</a><a href="#online">Online features</a><a href="#choices">Your choices</a><a href="#delete">Delete your account</a><a href="#children">Children</a><a href="#contact">Contact</a>
+</nav>
+<main>
+  <section id="data">
+    <h2>What is collected</h2>
+    <p>Foodie Passport ("the game", "we") is a tile-matching puzzle for iOS and Android. Your progress, coins, settings and profile name are stored on your device. The table lists everything that leaves it.</p>
+    <table class="stack">
+      <thead><tr><th>Data</th><th>Who receives it</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Data">Advertising ID of the device (IDFA on iOS, Google Advertising ID on Android), device model, OS version, IP address</td><td data-l="Who">Unity LevelPlay and the ad networks it works with</td><td data-l="Why">Showing and measuring ads; personalised only with your permission</td></tr>
+        <tr><td data-l="Data">Gameplay events: levels started and finished, boosters used, rewarded ads watched</td><td data-l="Who">Unity Analytics</td><td data-l="Why">Balancing difficulty and ad frequency</td></tr>
+        <tr><td data-l="Data">A random player ID and a copy of your progress</td><td data-l="Who">Unity Authentication and Cloud Save</td><td data-l="Why">Backing up your passport and restoring it on a new device</td></tr>
+        <tr><td data-l="Data">Your profile name and your scores (weekly points, best Rush, dishes collected)</td><td data-l="Who">Unity Leaderboards</td><td data-l="Why">Showing the rankings; your name and scores are visible to other players</td></tr>
+        <tr><td data-l="Data">The account ID from Apple, Google or Facebook, only if you link one</td><td data-l="Who">That provider and Unity Authentication</td><td data-l="Why">Signing you in on another device</td></tr>
+      </tbody>
+    </table>
+    <p class="note">We do not collect your name, email, contacts, photos or precise location. We do not sell personal data for money.</p>
+  </section>
+
+  <section id="ads">
+    <h2>Ads</h2>
+    <p>The game is free and paid for by ads: short videos you choose to watch for a reward, and full-screen ads between some levels. On iOS the game asks your permission before the advertising ID can be used for tracking. In the European Economic Area, the UK and Switzerland it asks whether you accept personalised ads before any ad loads. Elsewhere you can turn personalised ads off at any time in Settings.</p>
+    <p>Ad partners handle data under their own policies: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a> (LevelPlay, Unity Ads, Analytics, Cloud Save) and the networks listed in LevelPlay's partner list.</p>
+  </section>
+
+  <section id="online">
+    <h2>Online features</h2>
+    <p>When online features are on, the game signs you in with a random ID, without asking for any details, so your passport can be backed up. Linking Apple, Google or Facebook is optional and only lets you restore that backup on another device. Data is sent encrypted (HTTPS) and kept for as long as your account exists.</p>
+  </section>
+
+  <section id="choices">
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Personalised ads:</strong> Settings → Personalised ads, or the tracking switch in your phone's privacy settings.</li>
+      <li><strong>Delete everything:</strong> Settings → Delete account removes your progress on the device and the online backup and account.</li>
+      <li><strong>Access or deletion by request:</strong> write to us at the address below; we answer within 30 days.</li>
+    </ul>
+    <p class="note">Residents of the EU, UK, California and other places with privacy laws have the rights those laws give, including access, correction, deletion and objection.</p>
+  </section>
+
+  <section id="delete">
+    <h2>Delete your Foodie Passport account</h2>
+    <p>Foodie Passport is published by Yumfinity. You can delete your account and its data in two ways:</p>
+    <ol>
+      <li><strong>In the game:</strong> open Settings, tap <em>Delete account</em> and confirm. This happens at once.</li>
+      <li><strong>By email, without the game:</strong> write to <a href="mailto:yumfinity.support@gmail.com?subject=Delete%20my%20Foodie%20Passport%20account">yumfinity.support@gmail.com</a> with the subject "Delete my Foodie Passport account" and your player name. We delete it within 30 days and reply when it is done.</li>
+    </ol>
+    <table class="stack">
+      <thead><tr><th>Data</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Data">Player ID, online account and any linked Apple, Google or Facebook sign-in</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Cloud backup of your progress, coins and stamps</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Your name and scores on the leaderboards</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Progress stored on your device</td><td data-l="What happens">Deleted by the in-game option; uninstalling the game also removes it</td></tr>
+        <tr><td data-l="Data">Gameplay analytics events and ad measurement data</td><td data-l="What happens">Not linked to your name; kept by Unity and ad partners only for the periods their own policies set, then removed</td></tr>
+        <tr><td data-l="Data">Purchase records</td><td data-l="What happens">Kept by Google Play or the App Store as their policies and tax law require; we keep none ourselves</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="children">
+    <h2>Children</h2>
+    <p>The game is made for a general audience and is not directed at children under 13. We do not knowingly collect data from children under 13; if you believe a child has used online features, contact us and we will delete the data.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact and changes</h2>
+    <p>Questions or requests: <a href="mailto:yumfinity.support@gmail.com">yumfinity.support@gmail.com</a>. If this policy changes, the new version is posted on this page with a new effective date.</p>
+  </section>
+</main>
+<footer class="foot"><p><a href="../support/">Help &amp; support</a> · Foodie Passport by Yumfinity</p></footer>
+</body>
+</html>
