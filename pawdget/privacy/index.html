@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawdget Privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4e6,#24223f);--ink:light-dark(#3b2a24,#fff7ec);--soft:light-dark(#7a6256,#c3bce6);--card:light-dark(#ffffff,#33305a);--line:light-dark(#eadbc8,#4a4578);--brand:#ff9f43;--deep:#3b2a24;--cream:#fff4e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:light-dark(#c2621a,#ffc48a)}
+html{scroll-padding-top:72px}
+.cover{background:var(--brand);color:var(--deep);padding:clamp(28px,5vw,64px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center;border-bottom:4px solid var(--deep)}
+.cover h1{font-size:clamp(34px,6vw,52px)}
+.cover p{max-width:34em;margin:.8em 0 0;font-weight:600}
+.cover .date{font-weight:800;margin-top:1em}
+.cover svg{width:100%;max-width:300px;justify-self:center;height:auto}
+@media(max-width:600px){.cover{grid-template-columns:1fr}.cover svg{max-width:200px}}
+.links{display:flex;gap:6px 18px;flex-wrap:wrap;padding:12px max(5vw,16px);border-bottom:2px solid var(--line);background:var(--bg)}
+.links a{font-weight:700;font-size:15px;text-decoration:none;padding:6px 0}
+@media(min-width:900px){.links{position:sticky;top:0;z-index:2}}
+main{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px) 64px}
+section{padding:8px 0 22px;border-bottom:2px solid var(--line)}
+section:last-child{border-bottom:0}
+h2{font-size:clamp(24px,3.2vw,32px);margin:18px 0 8px;display:flex;gap:12px;align-items:center}
+h2::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--brand);border:3px solid var(--ink)}
+.note{color:var(--soft);font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card);border-radius:14px;overflow:hidden;border:2px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+.foot{background:var(--deep);color:var(--cream);padding:24px max(5vw,16px);text-align:center}
+.foot a{color:#ffc48a;font-weight:700}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div>
+    <h1>Pawdget privacy policy</h1>
+    <p>What the app keeps, what our partners see, and how you stay in control. You can play without an account; an account is only needed if you want an online backup.</p>
+    <p class="date">Effective 23 December 2026</p>
+  </div>
+  <svg viewBox="0 0 240 220" role="img" aria-label="A cat in a home screen widget">
+    <rect x="22" y="22" width="196" height="184" rx="34" fill="#3b2a24"/>
+    <rect x="14" y="12" width="196" height="184" rx="34" fill="#fff4e6" stroke="#3b2a24" stroke-width="5"/>
+    <path d="M70 70l14-34 22 26M170 70l-14-34-22 26" fill="#f2a35e" stroke="#3b2a24" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="120" cy="104" rx="58" ry="50" fill="#f2a35e" stroke="#3b2a24" stroke-width="5"/>
+    <circle cx="98" cy="100" r="7" fill="#3b2a24"/><circle cx="142" cy="100" r="7" fill="#3b2a24"/>
+    <path d="M112 118q8 8 16 0" fill="none" stroke="#3b2a24" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="84" cy="118" r="8" fill="#ff8fa3" opacity=".7"/><circle cx="156" cy="118" r="8" fill="#ff8fa3" opacity=".7"/>
+    <rect x="58" y="164" width="108" height="12" rx="6" fill="#ff9f43" stroke="#3b2a24" stroke-width="3"/>
+  </svg>
+</header>
+<nav class="links" aria-label="Sections">
+  <a href="#data">Data</a><a href="#ads">Ads</a><a href="#account">Account and backup</a><a href="#plus">Pawdget Plus</a><a href="#choices">Your choices</a><a href="#delete">Delete your account</a><a href="#children">Children</a><a href="#contact">Contact</a>
+</nav>
+<main>
+  <section id="data">
+    <h2>What is collected</h2>
+    <p>Pawdget ("the app", "we") is a virtual pet that lives in a home screen widget on iOS and Android. Your pets, seeds, items, streak and settings are stored on your device. The table lists everything that leaves it.</p>
+    <table class="stack">
+      <thead><tr><th>Data</th><th>Who receives it</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Data">Advertising ID of the device (IDFA on iOS, Google Advertising ID on Android), device model, OS version, IP address</td><td data-l="Who">Google AdMob</td><td data-l="Why">Showing and measuring the reward videos you choose to watch; personalised only with your permission</td></tr>
+        <tr><td data-l="Data">Your email address and a copy of your game save, only if you sign in</td><td data-l="Who">Supabase (our backup server)</td><td data-l="Why">Signing you in with a one-time code and restoring your pets on a new device</td></tr>
+        <tr><td data-l="Data">A random customer ID and your subscription status, only if you open Pawdget Plus</td><td data-l="Who">RevenueCat, Google Play, the App Store</td><td data-l="Why">Processing and restoring your subscription</td></tr>
+      </tbody>
+    </table>
+    <p class="note">We do not collect your name, contacts, photos or location. Payment details are handled by Google Play or the App Store and never reach us. We do not sell personal data.</p>
+  </section>
+
+  <section id="ads">
+    <h2>Ads</h2>
+    <p>The app is free. You can watch a short video to get a reward, for example double gifts or extra seeds, at most 8 times a day. There are no banner ads and no ads that interrupt play. In the European Economic Area, the UK and Switzerland the app asks whether you accept personalised ads before any ad loads, and you can change your answer in Settings → Ad privacy. On iOS the app asks your permission before the advertising ID can be used for tracking.</p>
+    <p>Google handles ad data under its own policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
+  </section>
+
+  <section id="account">
+    <h2>Account and backup</h2>
+    <p>Signing in is optional. If you choose Settings → Account, we send a one-time code to the email you enter. Once signed in, a copy of your save (pets, looks, seeds, items, streak and settings) is uploaded after you play so you can restore it on another phone. Data is sent encrypted (HTTPS), stored by <a href="https://supabase.com/privacy">Supabase</a>, and kept for as long as your account exists.</p>
+  </section>
+
+  <section id="plus">
+    <h2>Pawdget Plus</h2>
+    <p>Pawdget Plus is an optional subscription. Purchases go through Google Play or the App Store. <a href="https://www.revenuecat.com/privacy">RevenueCat</a> receives a random customer ID and the receipt from the store so the app knows your subscription is active and can restore it. You can cancel any time in your store account.</p>
+  </section>
+
+  <section id="choices">
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Personalised ads:</strong> Settings → Ad privacy (where shown), or the ads and tracking settings of your phone.</li>
+      <li><strong>Stop the backup:</strong> Settings → Account → Sign out. Your data stays on the phone.</li>
+      <li><strong>Delete your account:</strong> Settings → Account → Delete account removes the online account and backup.</li>
+      <li><strong>Access or deletion by request:</strong> write to us at the address below; we answer within 30 days.</li>
+    </ul>
+    <p class="note">Residents of the EU, UK, California and other places with privacy laws have the rights those laws give, including access, correction, deletion and objection.</p>
+  </section>
+
+  <section id="delete">
+    <h2>Delete your Pawdget account</h2>
+    <p>Pawdget is published by Yumfinity. You can delete your account and its data in two ways:</p>
+    <ol>
+      <li><strong>In the app:</strong> open Settings → Account, tap <em>Delete account</em> and confirm. This happens at once.</li>
+      <li><strong>By email, without the app:</strong> write to <a href="mailto:yumfinity.support@gmail.com?subject=Delete%20my%20Pawdget%20account">yumfinity.support@gmail.com</a> from the address you signed in with, with the subject "Delete my Pawdget account". We delete it within 30 days and reply when it is done.</li>
+    </ol>
+    <table class="stack">
+      <thead><tr><th>Data</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Data">Your account and email address</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Online backup of your pets, seeds and items</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Data stored on your phone</td><td data-l="What happens">Kept until you uninstall the app</td></tr>
+        <tr><td data-l="Data">Ad measurement data</td><td data-l="What happens">Not linked to your account; kept by Google only for the periods its own policy sets</td></tr>
+        <tr><td data-l="Data">Subscription and purchase records</td><td data-l="What happens">Kept by Google Play, the App Store and RevenueCat as their policies and tax law require</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="children">
+    <h2>Children</h2>
+    <p>The app is made for a general audience and is not directed at children under 13. We do not knowingly collect data from children under 13; if you believe a child has signed in, contact us and we will delete the data.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact and changes</h2>
+    <p>Questions or requests: <a href="mailto:yumfinity.support@gmail.com">yumfinity.support@gmail.com</a>. If this policy changes, the new version is posted on this page with a new effective date.</p>
+  </section>
+</main>
+<footer class="foot"><p><a href="../support/">Help &amp; support</a> · Pawdget by Yumfinity</p></footer>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pawdget Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff4e6,#24223f);--ink:light-dark(#3b2a24,#fff7ec);--soft:light-dark(#7a6256,#c3bce6);--card:light-dark(#ffffff,#33305a);--line:light-dark(#eadbc8,#4a4578);--brand:#ff9f43;--deep:#3b2a24;--cream:#fff4e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:light-dark(#c2621a,#ffc48a)}
+.cover{background:var(--brand);color:var(--deep);padding:clamp(28px,5vw,64px) max(5vw,16px);border-bottom:4px solid var(--deep)}
+.cover h1{font-size:clamp(34px,6vw,52px)}
+.cover p{max-width:34em;margin:.8em 0 0;font-weight:600}
+.mail{margin-top:1.3em;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.addr{background:#fff;color:var(--deep);border:3px solid var(--deep);border-radius:16px;padding:9px 16px;font-weight:800;font-size:18px;overflow-wrap:anywhere}
+.btn{font:800 16px/1 Nunito,sans-serif;border:3px solid var(--deep);border-radius:16px;padding:0 18px;min-height:46px;background:#ffc93c;color:var(--deep);cursor:pointer;box-shadow:0 4px 0 var(--deep);text-decoration:none;display:inline-flex;align-items:center}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--deep)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hint{font-size:14px}
+.page{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:820px;margin:0 auto}
+.page h2{font-size:clamp(26px,4vw,34px);margin-bottom:.6em}
+details{background:var(--card);border:3px solid var(--ink);border-radius:20px;margin:0 0 14px;box-shadow:0 4px 0 var(--ink)}
+summary{list-style:none;cursor:pointer;padding:14px 18px 14px 54px;position:relative;font-family:"Baloo 2",sans-serif;font-weight:700;font-size:19px;line-height:1.25;min-height:46px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"🐾";position:absolute;left:16px;top:12px;font-size:22px}
+.ans{padding:0 18px 16px 54px;color:var(--soft)}
+.ans p{margin:.2em 0 .6em}
+.ans ol{margin:.2em 0 .6em;padding-left:1.2em}
+.path{font-weight:800;color:var(--ink)}
+.foot{background:var(--deep);color:var(--cream);padding:28px max(5vw,16px);text-align:center}
+.foot a{color:#ffc48a;font-weight:700}
+</style>
+</head>
+<body>
+<header class="cover">
+  <h1>Pawdget help</h1>
+  <p>Widget not showing, lost your pet or a subscription that didn't arrive? Most answers are below. If not, write to us and we reply within two working days.</p>
+  <div class="mail">
+    <span class="addr" id="addr">yumfinity.support@gmail.com</span>
+    <button class="btn" id="copy" type="button">Copy address</button>
+    <a class="btn" href="mailto:yumfinity.support@gmail.com?subject=Pawdget%20help">Write an email</a>
+  </div>
+  <p class="hint" id="copied" aria-live="polite">Tell us your phone model and, for subscriptions, the order number from your store receipt.</p>
+</header>
+<main class="page">
+  <h2>Quick answers</h2>
+
+  <details>
+    <summary>How do I put my pet on the home screen?</summary>
+    <div class="ans">
+      <p><strong>Android:</strong> open <span class="path">Settings → Pin widget to home screen</span>, or press and hold an empty spot on the home screen, choose Widgets and drag Pawdget out.</p>
+      <p><strong>iPhone:</strong> press and hold the home screen, tap <span class="path">Edit → Add Widget</span>, search for Pawdget and pick a size.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Pinning the widget does nothing on my Xiaomi, Redmi or POCO phone</summary>
+    <div class="ans">
+      <p>These phones block apps from adding widgets until you allow it:</p>
+      <ol>
+        <li>Open your phone's <span class="path">Settings → Apps → Pawdget → Other permissions</span>.</li>
+        <li>Turn on <span class="path">Home screen shortcuts</span>.</li>
+        <li>Go back to Pawdget and tap <span class="path">Pin widget to home screen</span> again.</li>
+      </ol>
+      <p>The app shows a button that opens this page for you.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>I changed phones. How do I keep my pets?</summary>
+    <div class="ans">
+      <ol>
+        <li>On the old phone open <span class="path">Settings → Account</span>, enter your email and the code we send you.</li>
+        <li>On the new phone install Pawdget and sign in with the same email.</li>
+      </ol>
+      <p>If both phones have pets, the app asks which save to keep. While you are signed in, your pets are backed up after you play.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>I paid for Plus but it isn't active</summary>
+    <div class="ans">
+      <p>Open <span class="path">Settings → Pawdget Plus → Restore purchases</span> with internet on, signed in to the same Google Play or App Store account you paid with. If it still doesn't show, email us the order number from your receipt.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I cancel Plus?</summary>
+    <div class="ans">
+      <p>Subscriptions are managed by the store. On Android open <span class="path">Google Play → Profile → Payments &amp; subscriptions</span>; on iPhone open <span class="path">Settings → your name → Subscriptions</span>. Plus stays active until the end of the period you paid for.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>The reward video doesn't load</summary>
+    <div class="ans">
+      <p>Videos need internet and are sometimes not available for a while. Try again in a minute. You can watch up to 8 a day. With Plus, rewards are given straight away without a video.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I delete my account and data?</summary>
+    <div class="ans">
+      <p>Open <span class="path">Settings → Account → Delete account</span>. This removes the online account and backup at once. Subscriptions stay with your store account. You can also <a href="../privacy/#delete">ask us by email</a>.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I stop personalised ads?</summary>
+    <div class="ans">
+      <p>Yes. Where it is shown, use <span class="path">Settings → Ad privacy</span>. You can also reset or turn off your advertising ID in your phone's privacy settings.</p>
+    </div>
+  </details>
+</main>
+<footer class="foot"><p><a href="../privacy/">Privacy policy</a> · Pawdget by Yumfinity · yumfinity.support@gmail.com</p></footer>
+<script>
+{
+  const btn = document.getElementById('copy'), note = document.getElementById('copied');
+  btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(document.getElementById('addr').textContent); note.textContent = 'Address copied.'; }
+    catch { note.textContent = 'Copy it from the box above.'; }
+  });
+}
+</script>
+</body>
+</html>
