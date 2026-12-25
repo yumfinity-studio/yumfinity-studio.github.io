@@ -14,6 +14,11 @@
   const remember = (l) => { try { localStorage.setItem("lang", l); } catch (e) {} };
   if (asked) remember(pick);
 
+  const css = document.createElement("link");
+  css.rel = "stylesheet";
+  css.href = base + "picker.css";
+  document.head.append(css);
+
   let words = {};
   window.tr = (s) => (Object.hasOwn(words, s) ? words[s] : s);
   const load = (l) => (l === "en" ? Promise.resolve({}) : fetch(base + l + ".json").then((r) => { if (!r.ok) throw r; return r.json(); }));
@@ -33,7 +38,7 @@
     const bar = document.createElement("div");
     bar.style.cssText = "display:flex;justify-content:flex-end;padding:8px max(5vw,16px)";
     const box = document.createElement("select");
-    box.style.cssText = "font:700 16px Nunito,system-ui,sans-serif;color:inherit;background:Canvas;color:CanvasText;border:2px solid currentColor;border-radius:12px;padding:6px 10px;min-height:44px";
+    box.className = "langpick";
     for (const l in LANGS) box.add(new Option(LANGS[l], l));
     bar.append(box);
     if (document.querySelector(".cover")) document.body.prepend(bar);
