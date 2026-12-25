@@ -34,7 +34,9 @@ summary::before{content:"🐾";position:absolute;left:16px;top:12px;font-size:22
 .path{font-weight:800;color:var(--ink)}
 .foot{background:var(--deep);color:var(--cream);padding:28px max(5vw,16px);text-align:center}
 .foot a{color:#ffc48a;font-weight:700}
+h1{overflow-wrap:break-word;hyphens:auto}
 </style>
+<script src="../../i18n/i18n.js"></script>
 </head>
 <body>
 <header class="cover">
@@ -122,8 +124,8 @@ summary::before{content:"🐾";position:absolute;left:16px;top:12px;font-size:22
 {
   const btn = document.getElementById('copy'), note = document.getElementById('copied');
   btn.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(document.getElementById('addr').textContent); note.textContent = 'Address copied.'; }
-    catch { note.textContent = 'Copy it from the box above.'; }
+    try { await navigator.clipboard.writeText(document.getElementById('addr').textContent); note.textContent = tr(tr('Address copied.')); }
+    catch { note.textContent = tr("Copy didn't work here. The address is yumfinity.support@gmail.com"); }
   });
 }
 </script>
