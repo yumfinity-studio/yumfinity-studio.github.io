@@ -25,22 +25,55 @@ nav a{font-weight:700;text-decoration:none;color:#2a1d3d;border-radius:14px;padd
 .pawdget a{background:#fff4e6}
 a:focus-visible{outline:3px solid #3b2a24;outline-offset:3px}
 .foodie a:focus-visible{outline-color:#fff}
+.lang{margin-top:16px}
+select{font:inherit;font-weight:700;color:inherit;background:#fff;border:2px solid #3b2a24;border-radius:14px;padding:8px 12px;min-height:44px}
+select:focus-visible{outline:3px solid #c2621a;outline-offset:2px}
 footer{text-align:center;margin-top:32px}
 footer a{color:inherit}
 </style></head>
 <body><main>
-<header><h1>Yumfinity</h1><p>Small, friendly games and apps for your phone.</p></header>
+<header><h1>Yumfinity</h1><p data-t="tag">Small, friendly games and apps for your phone.</p>
+<div class="lang" id="langbox" hidden><select id="lang" aria-label="Language"></select></div></header>
 <div class="apps">
 <section class="foodie" id="foodie-passport">
 <div class="top"><img src="img/foodie-passport.png" alt="" width="80" height="80"><h2>Foodie Passport</h2></div>
-<p>A relaxing tile-matching puzzle: match three food tiles, travel ten cuisines and stamp every dish in your passport.</p>
-<nav aria-label="Foodie Passport"><a href="privacy/">Privacy policy</a><a href="support/">Help &amp; support</a><a href="delete-account/">Delete account</a></nav>
+<p data-t="foodie">A relaxing tile-matching puzzle: match three food tiles, travel ten cuisines and stamp every dish in your passport.</p>
+<nav aria-label="Foodie Passport"><a href="privacy/" data-t="privacy">Privacy policy</a><a href="support/" data-t="support">Help &amp; support</a><a href="delete-account/" data-t="delete">Delete account</a></nav>
 </section>
 <section class="pawdget" id="pawdget">
-<div class="top"><img src="img/pawdget.png" alt="" width="80" height="80"><h2>Pawdget</h2></div>
-<p>A cosy cat or dog that lives on your home screen. Feed it, pet it, take it for walks and collect postcards, all from a widget.</p>
-<nav aria-label="Pawdget"><a href="pawdget/privacy/">Privacy policy</a><a href="pawdget/terms/">Terms</a><a href="pawdget/support/">Help &amp; support</a><a href="pawdget/delete-account/">Delete account</a></nav>
+<div class="top"><img src="img/pawdget.png" alt="" width="80" height="80"><h2 data-t="name">Pawdget</h2></div>
+<p data-t="paw">A cosy cat or dog that lives on your home screen. Feed it, pet it, take it for walks and collect postcards, all from a widget.</p>
+<nav aria-label="Pawdget"><a href="pawdget/privacy/" data-t="privacy">Privacy policy</a><a href="pawdget/terms/" data-t="terms">Terms</a><a href="pawdget/support/" data-t="support">Help &amp; support</a><a href="pawdget/delete-account/" data-t="delete">Delete account</a></nav>
 </section>
 </div>
 <footer><a href="mailto:yumfinity.support@gmail.com">yumfinity.support@gmail.com</a></footer>
-</main></body></html>
+</main>
+<script>
+// Each row: language name, then the texts in the order of KEYS
+const KEYS = ["tag", "foodie", "paw", "name", "privacy", "terms", "support", "delete"];
+const T = {
+  en: ["English", "Small, friendly games and apps for your phone.", "A relaxing tile-matching puzzle: match three food tiles, travel ten cuisines and stamp every dish in your passport.", "A cosy cat or dog that lives on your home screen. Feed it, pet it, take it for walks and collect postcards, all from a widget.", "Pawdget", "Privacy policy", "Terms", "Help & support", "Delete account"],
+  vi: ["Tiếng Việt", "Game và ứng dụng nhỏ xinh cho điện thoại của bạn.", "Game xếp hình thư giãn: ghép ba ô món ăn giống nhau, đi qua mười nền ẩm thực và đóng dấu từng món vào hộ chiếu.", "Một bé mèo hoặc bé chó sống ngay trên màn hình chính. Cho ăn, vuốt ve, dắt đi dạo và sưu tầm bưu thiếp, tất cả từ widget.", "Boss Ở Nhà", "Chính sách quyền riêng tư", "Điều khoản", "Trợ giúp", "Xóa tài khoản"],
+  ja: ["日本語", "スマホで楽しむ、小さくてやさしいゲームとアプリ。", "のんびり遊べるタイルパズル。同じ料理のタイルを3つそろえて、10の食文化をめぐり、パスポートに料理のスタンプを集めよう。", "ホーム画面で暮らすネコやイヌ。ごはん、なでなで、おさんぽ、絵はがき集めまで、ぜんぶウィジェットから。", "Pawdget", "プライバシーポリシー", "利用規約", "ヘルプとサポート", "アカウントの削除"],
+  ko: ["한국어", "휴대폰에서 즐기는 작고 다정한 게임과 앱.", "느긋하게 즐기는 타일 맞추기 퍼즐. 같은 음식 타일 세 개를 맞추고, 열 가지 요리 문화를 여행하며 여권에 도장을 모아 보세요.", "홈 화면에 사는 포근한 고양이나 강아지. 밥 주기, 쓰다듬기, 산책, 엽서 모으기까지 모두 위젯에서 할 수 있어요.", "Pawdget", "개인정보처리방침", "이용약관", "도움말 및 지원", "계정 삭제"],
+  es: ["Español", "Juegos y apps pequeños y amables para tu móvil.", "Un puzle relajante: une tres fichas de comida, recorre diez cocinas del mundo y sella cada plato en tu pasaporte.", "Un gato o un perro que vive en tu pantalla de inicio. Dale de comer, acarícialo, sácalo a pasear y colecciona postales, todo desde un widget.", "Pawdget", "Política de privacidad", "Términos", "Ayuda y soporte", "Eliminar cuenta"],
+  pt: ["Português", "Jogos e apps pequenos e simpáticos para o seu celular.", "Um quebra-cabeça relaxante: combine três peças de comida, viaje por dez culinárias e carimbe cada prato no seu passaporte.", "Um gato ou cachorro que mora na sua tela inicial. Dê comida, faça carinho, leve para passear e colecione cartões-postais, tudo por um widget.", "Pawdget", "Política de privacidade", "Termos", "Ajuda e suporte", "Excluir conta"],
+  fr: ["Français", "Des petits jeux et applis sympas pour ton téléphone.", "Un puzzle relaxant : associe trois tuiles de plats, découvre dix cuisines et tamponne chaque plat dans ton passeport.", "Un chat ou un chien qui vit sur ton écran d'accueil. Nourris-le, caresse-le, promène-le et collectionne des cartes postales, le tout depuis un widget.", "Pawdget", "Politique de confidentialité", "Conditions", "Aide et assistance", "Supprimer le compte"],
+  de: ["Deutsch", "Kleine, freundliche Spiele und Apps für dein Handy.", "Ein entspanntes Kachelpuzzle: Kombiniere drei gleiche Speisen, bereise zehn Küchen und stemple jedes Gericht in deinen Pass.", "Eine Katze oder ein Hund auf deinem Startbildschirm. Füttern, streicheln, Gassi gehen und Postkarten sammeln, alles über ein Widget.", "Pawdget", "Datenschutzerklärung", "Nutzungsbedingungen", "Hilfe und Support", "Konto löschen"],
+  id: ["Bahasa Indonesia", "Game dan aplikasi kecil yang ramah untuk ponselmu.", "Puzzle santai: cocokkan tiga ubin makanan, jelajahi sepuluh kuliner dunia, dan stempel setiap hidangan di paspormu.", "Kucing atau anjing yang tinggal di layar utamamu. Beri makan, elus, ajak jalan-jalan, dan kumpulkan kartu pos, semuanya dari widget.", "Pawdget", "Kebijakan privasi", "Ketentuan", "Bantuan & dukungan", "Hapus akun"],
+  th: ["ไทย", "เกมและแอปเล็กๆ น่ารักสำหรับมือถือของคุณ", "เกมจับคู่แผ่นภาพแบบสบายๆ จับคู่อาหารเหมือนกันสามแผ่น ท่องไปในสิบวัฒนธรรมอาหาร แล้วประทับตราทุกจานลงในพาสปอร์ต", "น้องแมวหรือน้องหมาที่อยู่บนหน้าจอหลักของคุณ ให้อาหาร ลูบเล่น พาเดินเล่น และสะสมโปสการ์ด ทั้งหมดนี้ทำได้จากวิดเจ็ต", "Pawdget", "นโยบายความเป็นส่วนตัว", "ข้อกำหนด", "ช่วยเหลือ", "ลบบัญชี"]
+};
+const box = document.getElementById("lang");
+for (const l in T) box.add(new Option(T[l][0], l));
+function show(l) {
+  document.documentElement.lang = box.value = l;
+  document.querySelectorAll("[data-t]").forEach((e) => { e.textContent = T[l][KEYS.indexOf(e.dataset.t) + 1]; });
+}
+let saved = null;
+try { saved = localStorage.getItem("lang"); } catch (e) {}
+const wanted = [new URLSearchParams(location.search).get("lang"), saved, ...(navigator.languages || [navigator.language])];
+show(wanted.map((l) => (l || "").slice(0, 2).toLowerCase()).find((l) => Object.hasOwn(T, l)) || "en");
+box.onchange = () => { show(box.value); try { localStorage.setItem("lang", box.value); } catch (e) {} };
+document.getElementById("langbox").hidden = false;
+</script>
+</body></html>
