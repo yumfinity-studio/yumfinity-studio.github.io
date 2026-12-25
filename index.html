@@ -1,17 +1,46 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yumfinity — Foodie Passport</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yumfinity — Foodie Passport and Pawdget</title>
+<meta name="description" content="Yumfinity makes Foodie Passport, a relaxing tile-matching puzzle, and Pawdget, a pet that lives on your home screen.">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#4b2a8a;color:#fff;font:17px/1.6 Nunito,system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-h1{font-family:"Baloo 2",system-ui,sans-serif;font-size:clamp(36px,8vw,60px);margin:0;color:#f3b23a;line-height:1}
-p{color:#e6dcff;max-width:30em;margin:.8em auto}
-nav{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:1.2em}
-a{font-weight:700;background:#f3b23a;color:#2a1d3d;text-decoration:none;border-radius:14px;padding:12px 18px;box-shadow:0 4px 0 #b9811c}
-small{display:block;margin-top:2em;color:#cdbdf2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#fff4e6;color:#3b2a24;font:17px/1.6 Nunito,system-ui,sans-serif;padding:40px 20px}
+main{width:100%;max-width:920px}
+header{text-align:center;margin-bottom:32px}
+h1,h2{font-family:"Baloo 2",system-ui,sans-serif;line-height:1;margin:0}
+h1{font-size:clamp(40px,8vw,60px)}
+header p{margin:.6em 0 0}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+section{border-radius:28px;padding:28px;display:flex;flex-direction:column}
+.foodie{background:#4b2a8a;color:#fff}
+.pawdget{background:#ff9f43}
+.top{display:flex;align-items:center;gap:16px}
+.top img{width:80px;height:80px;border-radius:20px;flex:none}
+h2{font-size:32px}
+.foodie h2{color:#f3b23a}
+section p{margin:18px 0 22px}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+nav a{font-weight:700;text-decoration:none;color:#2a1d3d;border-radius:14px;padding:10px 15px}
+.foodie a{background:#f3b23a}
+.pawdget a{background:#fff4e6}
+a:focus-visible{outline:3px solid #3b2a24;outline-offset:3px}
+.foodie a:focus-visible{outline-color:#fff}
+footer{text-align:center;margin-top:32px}
+footer a{color:inherit}
 </style></head>
 <body><main>
-<h1>Foodie Passport</h1>
+<header><h1>Yumfinity</h1><p>Small, friendly games and apps for your phone.</p></header>
+<div class="apps">
+<section class="foodie" id="foodie-passport">
+<div class="top"><img src="img/foodie-passport.png" alt="" width="80" height="80"><h2>Foodie Passport</h2></div>
 <p>A relaxing tile-matching puzzle: match three food tiles, travel ten cuisines and stamp every dish in your passport.</p>
-<nav><a href="privacy/">Privacy policy</a><a href="support/">Help &amp; support</a><a href="delete-account/">Delete account</a></nav>
-<small>Yumfinity · yumfinity.support@gmail.com</small>
+<nav aria-label="Foodie Passport"><a href="privacy/">Privacy policy</a><a href="support/">Help &amp; support</a><a href="delete-account/">Delete account</a></nav>
+</section>
+<section class="pawdget" id="pawdget">
+<div class="top"><img src="img/pawdget.png" alt="" width="80" height="80"><h2>Pawdget</h2></div>
+<p>A cosy cat or dog that lives on your home screen. Feed it, pet it, take it for walks and collect postcards, all from a widget.</p>
+<nav aria-label="Pawdget"><a href="pawdget/privacy/">Privacy policy</a><a href="pawdget/terms/">Terms</a><a href="pawdget/support/">Help &amp; support</a><a href="pawdget/delete-account/">Delete account</a></nav>
+</section>
+</div>
+<footer><a href="mailto:yumfinity.support@gmail.com">yumfinity.support@gmail.com</a></footer>
 </main></body></html>
