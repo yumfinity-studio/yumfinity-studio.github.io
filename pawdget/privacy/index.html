@@ -40,8 +40,8 @@ th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
 <header class="cover">
   <div>
     <h1>Pawdget privacy policy</h1>
-    <p>What the app keeps, what our partners see, and how you stay in control. You can play without an account; an account is only needed if you want an online backup.</p>
-    <p class="date">Effective 23 December 2026</p>
+    <p>What the app keeps, what our partners see, and how you stay in control. You can play without an account; an account is only needed for an online backup or for visiting friends.</p>
+    <p class="date">Effective 25 December 2026</p>
   </div>
   <svg viewBox="0 0 240 220" role="img" aria-label="A cat in a home screen widget">
     <rect x="22" y="22" width="196" height="184" rx="34" fill="#3b2a24"/>
@@ -55,7 +55,7 @@ th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
   </svg>
 </header>
 <nav class="links" aria-label="Sections">
-  <a href="#data">Data</a><a href="#ads">Ads</a><a href="#account">Account and backup</a><a href="#plus">Pawdget Plus</a><a href="#choices">Your choices</a><a href="#delete">Delete your account</a><a href="#children">Children</a><a href="#contact">Contact</a>
+  <a href="#data">Data</a><a href="#ads">Ads</a><a href="#account">Account and backup</a><a href="#friends">Friends</a><a href="#plus">Pawdget Plus</a><a href="#choices">Your choices</a><a href="#delete">Delete your account</a><a href="#children">Children</a><a href="#contact">Contact</a>
 </nav>
 <main>
   <section id="data">
@@ -66,10 +66,12 @@ th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
       <tbody>
         <tr><td data-l="Data">Advertising ID of the device (IDFA on iOS, Google Advertising ID on Android), device model, OS version, IP address</td><td data-l="Who">Google AdMob</td><td data-l="Why">Showing and measuring the reward videos you choose to watch; personalised only with your permission</td></tr>
         <tr><td data-l="Data">Your name, email address and profile picture link from Google, Facebook or Apple, and a copy of your game save, only if you sign in</td><td data-l="Who">Supabase (our backup server); Google, Meta or Apple for the sign-in itself</td><td data-l="Why">Signing you in and restoring your pets on a new device</td></tr>
+        <tr><td data-l="Data">Home name, your pet's name and look, friend list, visits, letters you write, photos you attach to a letter, blocks, reports, language and time zone, only if you turn on Friends</td><td data-l="Who">Supabase; your friends see only your home name, your pet's name and look, and the visits and letters you send them</td><td data-l="Why">Letting pets visit each other and carry letters, and keeping the feature safe</td></tr>
+        <tr><td data-l="Data">Firebase installation ID (a random ID for this install), only if you turn on Friends on Android</td><td data-l="Who">Google Firebase Cloud Messaging, Supabase</td><td data-l="Why">Telling you that a friend's pet has arrived</td></tr>
         <tr><td data-l="Data">A random customer ID and your subscription status, only if you open Pawdget Plus</td><td data-l="Who">RevenueCat, Google Play, the App Store</td><td data-l="Why">Processing and restoring your subscription</td></tr>
       </tbody>
     </table>
-    <p class="note">We do not collect your name, contacts, photos or location. Payment details are handled by Google Play or the App Store and never reach us. We do not sell personal data.</p>
+    <p class="note">Beyond what the table lists, we do not collect your contacts or location, and we never look through your photo library: a photo leaves your device only when you attach it to a letter. Payment details are handled by Google Play or the App Store and never reach us. We do not sell personal data.</p>
   </section>
 
   <section id="ads">
@@ -83,6 +85,14 @@ th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
     <p>Signing in is optional. If you choose Settings → Account, you sign in with Google, Facebook or (on iPhone) Apple. We receive only your name, email address and profile picture link from that service; we never see your password. Once signed in, a copy of your save (pets, looks, seeds, items, streak and settings) is uploaded after you play so you can restore it on another phone. Data is sent encrypted (HTTPS), stored by <a href="https://supabase.com/privacy">Supabase</a>, and kept for as long as your account exists.</p>
   </section>
 
+  <section id="friends">
+    <h2>Friends, visits and letters</h2>
+    <p>Friends is optional and needs an account. You choose a home name, and you become friends only with people who use your invite code. Friends see your home name and your pet's name and look. They never see your email address or your name from Google, Facebook or Apple.</p>
+    <p>Letters are up to 140 characters. They are sent encrypted (HTTPS) and stored on our server so your friend can read them; they are not end-to-end encrypted. An automatic filter refuses some words, links and phone numbers. We do not read letters unless someone reports them. Letters and the record of past visits are deleted after 30 days.</p>
+    <p>You can attach one photo to a letter, taken with the camera or picked from your library. The app shrinks the photo and removes hidden details such as the place it was taken before sending. Only the friend you send it to can open it in the app. The photo is deleted together with the letter, after 30 days at the latest. If your friend reports the letter, we keep a copy of the photo until the report is handled, for at most 90 days.</p>
+    <p>If you report a home or a letter, we keep a copy of the reported names and letter so we can review it. The other person is not told who reported them. Blocking a home removes it from your friends and deletes the letters it sent you.</p>
+  </section>
+
   <section id="plus">
     <h2>Pawdget Plus</h2>
     <p>Pawdget Plus is an optional subscription. Purchases go through Google Play or the App Store. <a href="https://www.revenuecat.com/privacy">RevenueCat</a> receives a random customer ID and the receipt from the store so the app knows your subscription is active and can restore it. You can cancel any time in your store account.</p>
@@ -93,7 +103,8 @@ th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
     <ul>
       <li><strong>Personalised ads:</strong> Settings → Ad privacy (where shown), or the ads and tracking settings of your phone.</li>
       <li><strong>Stop the backup:</strong> Settings → Account → Sign out. Your data stays on the phone.</li>
-      <li><strong>Delete your account:</strong> Settings → Account → Delete account removes the online account and backup.</li>
+      <li><strong>Friends:</strong> do not open the Friends screen, or remove or block a friend there. Notifications can be turned off in your phone's settings.</li>
+      <li><strong>Delete your account:</strong> Settings → Account → Delete account removes the online account, backup and friends data.</li>
       <li><strong>Access or deletion by request:</strong> write to us at the address below; we answer within 30 days.</li>
     </ul>
     <p class="note">Residents of the EU, UK, California and other places with privacy laws have the rights those laws give, including access, correction, deletion and objection.</p>
@@ -111,6 +122,9 @@ th{font-weight:700;background:light-dark(#ffe9d2,#3a3663)}
       <tbody>
         <tr><td data-l="Data">Your account, name and email address</td><td data-l="What happens">Deleted</td></tr>
         <tr><td data-l="Data">Online backup of your pets, seeds and items</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Home name, friends, visits, letters you sent or received, invite codes, blocks, notification ID</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Reports other people made about you</td><td data-l="What happens">Deleted</td></tr>
+        <tr><td data-l="Data">Reports you made about others</td><td data-l="What happens">Kept without your account, so we can finish reviewing them</td></tr>
         <tr><td data-l="Data">Data stored on your phone</td><td data-l="What happens">Kept until you uninstall the app</td></tr>
         <tr><td data-l="Data">Ad measurement data</td><td data-l="What happens">Not linked to your account; kept by Google only for the periods its own policy sets</td></tr>
         <tr><td data-l="Data">Subscription and purchase records</td><td data-l="What happens">Kept by Google Play, the App Store and RevenueCat as their policies and tax law require</td></tr>
